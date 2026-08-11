@@ -1,0 +1,25 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# ChromaDB vector store data directory
+chroma_db/
+
+# Python cache & build
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Environment & logs
+.env
+.env.*
+*.log
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store

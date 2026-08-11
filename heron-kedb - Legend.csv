@@ -1,0 +1,29 @@
+RDE Workshop — Heron Print & Packaging | Plant B East — Reference Materials
+
+This workbook contains three reference sheets for use during the RDE case study workshop.
+
+SHEET 1: Equipment Inventory
+One row per physical or logical asset at Plant B East.
+Organized by zone (colour-coded rows).
+"Use this sheet to understand what assets exist, what sensors they expose, and what failure modes they have."
+The Cascade Risk column uses colour coding:
+CRITICAL = asset failure cascades to plant-wide impact (all presses or life-safety)
+HIGH = asset failure cascades to one or more press halls
+MEDIUM = asset failure affects a single production line or area
+LOW = asset failure is contained to the asset itself
+
+SHEET 2: Cascade Scenarios
+Five fault scenarios showing step-by-step how a single fault propagates across domains.
+Row colour indicates the domain of each step:
+"Yellow = OT (Operational Technology — presses, ink systems, UV curing)"
+"Red = BMS (Building Management System — HVAC, power, compressed air)"
+"Blue = IT (MES, network, servers)"
+"Green = Facility (fire, security, environmental sensors)"
+Alarm count estimates are shown per scenario in the Notes column.
+
+SHEET 3: KEDB (Known Error Database)
+12 known error entries covering the main failure modes at Plant B East.
+Automation Level column:
+GREEN (AUTONOMOUS) = system can resolve without human approval
+RED (HITL) = human approval required before any action is taken
+"Priority coding: P1 = critical (immediate), P2 = major, P3 = minor / trending"
