@@ -3,8 +3,6 @@ venv/
 .venv/
 env/
 
-# ChromaDB vector store data directory
-chroma_db/
 
 # Python cache & build
 __pycache__/
